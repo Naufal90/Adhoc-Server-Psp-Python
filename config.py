@@ -1,0 +1,43 @@
+# Server Configuration
+SERVER_PORT = 27312
+SERVER_HTTP_PORT = 8080
+SERVER_LISTEN_BACKLOG = 128
+SERVER_USER_MAXIMUM = 1024
+SERVER_USER_TIMEOUT = 15
+SERVER_DATABASE = "database.db"
+SERVER_STATUS_XMLOUT = "www/status.xml"
+SERVER_SHUTDOWN_MESSAGE = "PROMETHEUS HUB IS SHUTDOWN!"
+
+# Auto Port Finding Configuration
+# Jika diaktifkan, server akan otomatis mencari port kosong terdekat jika port utama gagal.
+AUTO_FIND_TCP_PORT = True  
+AUTO_FIND_HTTP_PORT = True  
+
+# Jumlah maksimal port yang dicoba ke atas (contoh: 27312 -> 27313 -> ... sampai batas ini)
+AUTO_PORT_MAX_TRIES = 100
+
+# Pipe Configuration
+PIPE_NAME = "pipe"
+PIPE_START = "START"
+PIPE_STOP = "STOP"
+
+# Packet Opcodes
+OPCODE_PING = 0
+OPCODE_LOGIN = 1
+OPCODE_CONNECT = 2
+OPCODE_DISCONNECT = 3
+OPCODE_SCAN = 4
+OPCODE_SCAN_COMPLETE = 5
+OPCODE_CONNECT_BSSID = 6
+OPCODE_CHAT = 7
+
+# PSP Constants
+PRODUCT_CODE_LENGTH = 9
+ADHOCCTL_GROUPNAME_LEN = 8
+ADHOCCTL_NICKNAME_LEN = 128
+ETHER_ADDR_LEN = 6
+
+# User States
+USER_STATE_WAITING = 0
+USER_STATE_LOGGED_IN = 1
+USER_STATE_TIMED_OUT = 2
